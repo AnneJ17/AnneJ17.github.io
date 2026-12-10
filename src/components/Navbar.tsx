@@ -32,7 +32,7 @@ export default function Navbar() {
         <button
           type="button"
           onClick={() => goTo('home')}
-          className="font-display text-3xl font-extrabold tracking-tight text-charcoal focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-deep-teal"
+          className="rounded-full bg-white/85 px-4 py-1 font-display text-3xl font-extrabold tracking-tight text-charcoal shadow-md backdrop-blur focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-deep-teal"
           aria-label="Anne Joseph, back to top"
         >
           Anne<span className="text-coral">.</span>

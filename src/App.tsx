@@ -1,10 +1,10 @@
 import About from './components/About'
 import Hero from './components/Hero'
 import Navbar from './components/Navbar'
+import Work from './components/Work'
 
 // Temporary placeholder sections. We'll replace these one by one.
 const placeholders = [
-  { id: 'work', title: 'Work', background: 'bg-cream' },
   { id: 'creative', title: 'Creative Corner', background: 'bg-white' },
   { id: 'contact', title: 'Say Hello!', background: 'bg-cream' },
 ]
@@ -16,6 +16,7 @@ export default function App() {
       <main>
         <Hero />
         <About />
+        <Work />
 
         {placeholders.map((section) => (
           <section
